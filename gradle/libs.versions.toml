@@ -1,7 +1,7 @@
 [versions]
 gson = "2.15.0"
 jspecify = "1.0.1"
-playwright = "1.65.1"
+playwright = "1.65.2"
 shadow = "9.6.1"
 spotless = "8.12.0"
 versions = "0.67.0"
